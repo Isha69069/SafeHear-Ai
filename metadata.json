@@ -1,0 +1,7 @@
+{
+  "name": "SafeHear AI",
+  "description": "A cute, intelligent, and safety-focused app that listens for horns or sirens while the user wears earbuds, providing alerts to ensure user safety.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
